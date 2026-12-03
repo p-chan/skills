@@ -1,0 +1,32 @@
+name: Feature request
+description: Suggest a new feature or an improvement to an existing one
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: Background and motivation
+      description: Why is this needed? Whose problem does it solve?
+  - type: textarea
+    attributes:
+      label: Desired outcome
+      description: What should be true once this is done?
+  - type: textarea
+    attributes:
+      label: Scope
+      description: What this issue covers
+  - type: textarea
+    attributes:
+      label: Out of scope
+      description: What this issue does not cover
+  - type: textarea
+    attributes:
+      label: Done when
+      description: What must be true to close this issue?
+  - type: textarea
+    attributes:
+      label: Open questions
+      description: Anything not yet decided
+  - type: textarea
+    attributes:
+      label: Additional context
+      description: Reference URLs, screenshots, related issues, etc.
