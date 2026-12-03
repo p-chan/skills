@@ -1,5 +1,5 @@
-name: 機能の提案
-description: 新しい機能や、既存の機能の改善を提案する
+name: 機能の提案・改善
+description: 新しい機能、既存の機能の改善、リファクタリングなどを提案する
 labels: [enhancement]
 body:
   - type: textarea

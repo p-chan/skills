@@ -7,7 +7,7 @@ description: GitHub の Issue テンプレート（Issue Forms）を導入する
 
 `templates/<言語>/` のファイルを、リポジトリの `.github/ISSUE_TEMPLATE/` に置く。
 
-- `feature_request.yml` - 新機能や既存機能の改善の提案
+- `feature_request.yml` - バグ以外（新機能、既存機能の改善、リファクタリングなど）の提案
 - `bug_report.yml` - バグの報告
 
 `.github/ISSUE_TEMPLATE/` にファイルがすでにあるときは、変更せずにユーザーに報告する。
