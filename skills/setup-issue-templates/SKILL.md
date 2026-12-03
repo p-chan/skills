@@ -1,6 +1,6 @@
 ---
 name: setup-issue-templates
-description: GitHub の Issue テンプレート（Issue Forms）を導入する。リポジトリに Issue テンプレートを新しく置くときに使う。
+description: GitHub の Issue テンプレートを導入する。リポジトリに Issue テンプレートを新しく置くときに使う。
 ---
 
 # Issue テンプレートの導入
