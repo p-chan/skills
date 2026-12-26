@@ -80,6 +80,8 @@ auto-merge を有効にするトークンは、次の表で選ぶ。
 
 GitHub App の秘密鍵は、Dependabot secrets に登録する。Dependabot の PR で動くワークフローは、Actions secrets を読めない。同じ鍵を Actions secrets にも登録しているときは、鍵を更新するたびに両方を差し替える。
 
+p-chan が所有するリポジトリでは、[p-chan-release](https://github.com/settings/apps/p-chan-release) を使う。Client ID は Actions variables の `RELEASE_APP_CLIENT_ID` に、秘密鍵は `RELEASE_APP_PRIVATE_KEY` に登録する。秘密鍵は [1Password](https://start.1password.com/open/i?a=LM5F3GUMXZESHA52XDBWU2IBH4&v=qmldmb6wi6rv7qu5sxemwffyv4&i=r5gvx4e6whdhpoukqttkgjzzga&h=my.1password.com) にある。
+
 ### ワークフローファイルを変更する PR
 
 `github-actions` の更新のようにワークフローファイルを変更する PR は、トークンに `workflows` 権限がないと、auto-merge の有効化に失敗したり、有効にしたあとで解除されたりすることがある。ブランチがデフォルトブランチより古いときだけ起きるという報告と、常に起きるという報告があり、公式の説明は見つかっていない。
