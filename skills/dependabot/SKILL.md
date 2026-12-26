@@ -54,3 +54,5 @@ PR で CI が動き、そのジョブがデフォルトブランチのルール�
 - github-actions スキルに沿って書いたワークフローが、Dependabot の PR で auto-merge を有効にする
 
 ワークフローは、PR の作成者が `dependabot[bot]` で、`dependabot/fetch-metadata` の `update-type` が `version-update:semver-major` 以外の PR だけを対象にする。これで、minor、patch とセキュリティアップデートが自動マージの対象になる。major はセキュリティアップデートでも手でマージする。マージ方式は、リポジトリで許可されているものに揃える。
+
+auto-merge は `GITHUB_TOKEN` で有効にする。ただし、`GITHUB_TOKEN` で有効にした auto-merge のマージでは、デフォルトブランチへの push で動くワークフローが起動しない。リリースやデプロイなど、マージ後に動かす必要があるワークフローがあるときや、マージキューを使うときは、GitHub App のトークンを使う。マージキューには、`GITHUB_TOKEN` では PR を追加できない。
